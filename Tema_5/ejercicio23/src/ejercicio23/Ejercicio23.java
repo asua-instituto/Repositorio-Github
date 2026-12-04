@@ -21,6 +21,7 @@ package ejercicio23;
     • Crea otros 2 objetos, uno por cada clase, utilizando el
     constructor por defecto y, luego, utiliza los métodos
     creados para asignarle valores a sus atributos.
+
     • Por último muestra la información de cada objeto por
     pantalla.
 */
@@ -37,5 +38,6 @@ public class Ejercicio23 {
     public static void main(String[] args) {
         // TODO code application logic here
     }
+    
     
 }
